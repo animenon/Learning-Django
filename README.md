@@ -4,21 +4,11 @@
 
 <strong>Introducing Django</strong>
 
-This is a short introduction to the Django framework. Django is a web development
-framework written in Python, and its aim is to be versatile.
-It's capable of building any application you might envision, but it's also
-performant and convenient. You'll build applications quickly, and they'll run quickly as well.
-Django is also a very complete framework. Out of the box, it contains everything you need 
-to build any web application.
+Django is a high-level, open-source web framework written in Python. It provides a rich collection of built-in features and tools that help developers build full-stack web applications quickly and efficiently.
 
-It has its own HTML template language, a beautiful ORM framework for storing your data
-in a database, sessions, authentication, internationalization, etc.
+Django follows the Model-View-Template (MVT) architectural pattern, which helps organise application code into different components. It provides built-in features such as an authentication system, Object-Relational Mapping (ORM), URL routing and an administration interface.
 
-Now, what I want to focus on are the various components that make up a Django application.
-Mainly, the following three types of components:
-models, templates, and views.
-And these three types of components together make up the architecture that's central to Django,
-which is aptly called model template view, or MTV in short.
+Django also includes security features that help developers protect their applications against common web vulnerabilities. It makes application development faster, easier to maintain and more scalable.
 
 <strong>Features of Django</strong>
 
